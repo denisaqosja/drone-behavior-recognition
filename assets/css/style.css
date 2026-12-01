@@ -35,7 +35,6 @@ h1 span { color:inherit; }
 .figure-link { display:block; background:var(--white); border-radius:.2rem; }
 .figure-link img { width:100%; height:auto; margin-inline:auto; }
 .figure-link:hover { outline:1px solid var(--line); outline-offset:3px; }
-.figure-link::after { content:'View full-size figure'; display:block; padding-top:.35rem; text-align:right; color:var(--teal); font-size:.875rem; line-height:1.5; }
 figcaption,.caption { max-width:var(--reading); margin:.9rem auto 0; color:var(--muted); font-size:.875rem; line-height:1.6; }
 figcaption strong { color:var(--ink); }
 #methodology > .scientific-figure:first-of-type { --figure-width:860px; }
@@ -118,7 +117,7 @@ dialog::backdrop { background:#292F2BCC; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 @media print {
-  .demo-controls,.figure-link::after,footer a { display:none; }
+  .demo-controls,footer a { display:none; }
   .section { padding:1.5rem 0; }
   .scientific-figure,table { break-inside:avoid; }
   video { max-height:220px; }
