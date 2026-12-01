@@ -38,7 +38,7 @@ h1 span { color:inherit; }
 .figure-link::after { content:'View full-size figure'; display:block; padding-top:.35rem; text-align:right; color:var(--teal); font-size:.875rem; line-height:1.5; }
 figcaption,.caption { max-width:var(--reading); margin:.9rem auto 0; color:var(--muted); font-size:.875rem; line-height:1.6; }
 figcaption strong { color:var(--ink); }
-#methodology > .scientific-figure { --figure-width:860px; }
+#methodology > .scientific-figure:first-of-type { --figure-width:860px; }
 .model .scientific-figure { --figure-width:800px; }
 #demonstration > .scientific-figure { --figure-width:650px; }
 .scope-note { padding:1rem 1.25rem; border-left:3px solid var(--teal); background:var(--pale); font-size:.9375rem; }
@@ -125,3 +125,10 @@ dialog::backdrop { background:#292F2BCC; }
   body { font-size:11pt; }
   main { max-width:none; }
 }
+
+/* Compact class groups within the multi-task framework only. */
+.framework-labels { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem 1.5rem; width:min(100%,600px); margin:1.25rem auto; }
+.framework-labels h3 { font-size:1rem; line-height:1.4; font-weight:650; letter-spacing:0; margin-bottom:.5rem; }
+.framework-labels ul { display:flex; flex-wrap:wrap; gap:.35rem; padding:0; margin:0; list-style:none; }
+.framework-labels li { padding:.15rem .5rem; border-radius:.3rem; background:var(--pale); color:var(--teal); font-size:.875rem; line-height:1.5; }
+.framework-labels > div:last-child li { background:#EDF0F4; color:#52616E; }
