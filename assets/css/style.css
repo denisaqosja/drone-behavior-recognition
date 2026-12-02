@@ -57,7 +57,7 @@ summary { padding:.85rem .25rem; color:var(--ink); font-size:1rem; font-weight:6
 summary::marker { color:var(--teal); }
 .detail-content { padding:.5rem .25rem 1.5rem; }
 .detail-content .scientific-figure { margin-block:1.5rem; }
-.figure-pair { display:grid; grid-template-columns:1fr; gap:1rem; }
+.figure-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
 code { background:var(--pale); padding:.15rem .3rem; font-size:.9em; border-radius:.2rem; }
 .model { margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
 .model-heading { max-width:var(--reading); margin:0 auto 1.5rem; text-align:center; }
@@ -101,6 +101,7 @@ dialog::backdrop { background:#292F2BCC; }
 .dialog-image-wrap img { max-width:none; min-width:100%; width:auto; margin:auto; }
 #dialog-caption { max-width:var(--reading); margin:1rem auto 0; font-size:.875rem; line-height:1.6; }
 @media (max-width:40rem) {
+  .figure-pair { grid-template-columns:1fr; }
   main,footer { width:calc(100% - 2rem); }
   .hero { padding-bottom:2.5rem; }
   .desktop-break { display:none; }
