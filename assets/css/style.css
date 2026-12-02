@@ -57,8 +57,7 @@ summary { padding:.85rem .25rem; color:var(--ink); font-size:1rem; font-weight:6
 summary::marker { color:var(--teal); }
 .detail-content { padding:.5rem .25rem 1.5rem; }
 .detail-content .scientific-figure { margin-block:1.5rem; }
-.figure-pair { display:grid; grid-template-columns:1fr; gap:1.5rem; margin-top:1.5rem; }
-.figure-pair .scientific-figure { margin:0 auto; }
+.figure-pair { display:grid; grid-template-columns:1fr; gap:1rem; }
 code { background:var(--pale); padding:.15rem .3rem; font-size:.9em; border-radius:.2rem; }
 .model { margin-top:2rem; padding-top:2rem; border-top:1px solid var(--line); }
 .model-heading { max-width:var(--reading); margin:0 auto 1.5rem; text-align:center; }
@@ -133,3 +132,7 @@ dialog::backdrop { background:#292F2BCC; }
 .framework-labels ul { display:flex; flex-wrap:wrap; gap:.35rem; padding:0; margin:0; list-style:none; }
 .framework-labels li { padding:.15rem .5rem; border-radius:.3rem; background:var(--pale); color:var(--teal); font-size:.875rem; line-height:1.5; }
 .framework-labels > div:last-child li { background:#EDF0F4; color:#52616E; }
+
+/* Preserve the original reading-width disclosure layout without a toggle. */
+.time-frequency { max-width:var(--reading); margin:1.5rem auto 0; border-block:1px solid var(--line); }
+.time-frequency-heading { margin:0; padding:.85rem .25rem; color:var(--ink); font-size:1rem; line-height:1.7; font-weight:600; letter-spacing:normal; text-align:left; text-wrap:wrap; }
