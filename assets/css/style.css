@@ -136,3 +136,10 @@ dialog::backdrop { background:#292F2BCC; }
 /* Preserve the original reading-width disclosure layout without a toggle. */
 .time-frequency { max-width:var(--reading); margin:1.5rem auto 0; border-block:1px solid var(--line); }
 .time-frequency-heading { margin:0; padding:.85rem .25rem; color:var(--ink); font-size:1rem; line-height:1.7; font-weight:600; letter-spacing:normal; text-align:left; text-wrap:wrap; }
+
+/* Compact stacked spectrograms; keep tablet/mobile figures fully responsive. */
+.time-frequency .figure-pair { gap:1rem; margin-top:.75rem; }
+.time-frequency .figure-pair .scientific-figure { width:75%; margin:0 auto; }
+@media (max-width:64rem) {
+  .time-frequency .figure-pair .scientific-figure { width:100%; }
+}
